@@ -1,0 +1,65 @@
+.characters-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.page-header h1 {
+    margin: 0 0 8px;
+    font-size: 32px;
+    color: #1a1a1a;
+}
+
+.page-header p {
+    margin: 0;
+    color: #666;
+    font-size: 16px;
+}
+
+.characters-count {
+    text-align: center;
+    margin: 16px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.characters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+    margin: 32px 0;
+}
+
+@media (max-width: 768px) {
+    .characters-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .characters-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.no-results {
+    text-align: center;
+    padding: 48px 16px;
+    color: #999;
+}
+
+.error-message {
+    text-align: center;
+    padding: 48px 16px;
+    color: #d63031;
+}
+
+.error-message h2 {
+    margin: 0 0 16px;
+    font-size: 24px;
+}
